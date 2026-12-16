@@ -1,0 +1,6 @@
+{
+  "task_name": "social-publisher",
+  "implementor": "gyy",
+  "needed_mcp_servers": ["filesystem"],
+  "needed_local_tools": ["claim_done", "python_execute"]
+}
