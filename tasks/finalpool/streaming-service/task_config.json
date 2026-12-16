@@ -1,0 +1,1 @@
+{"task_name":"streaming-service","implementor":"haoze","needed_mcp_servers":["filesystem"],"needed_local_tools":["claim_done","python_execute"]}
